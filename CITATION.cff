@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use Multi2AV-Safety, PerceptGuard, or OmniRisk-Train, please cite this paper."
+type: article
+title: "Multi2AV-Safety: Benchmarking Safety in Multimodal-to-Audio-Video Generation"
+authors:
+  - family-names: Jiang
+    given-names: Kaichao
+  - family-names: Miao
+    given-names: Changtao
+  - family-names: Wu
+    given-names: Baiqi
+  - family-names: Lu
+    given-names: Zhiyuan
+  - family-names: Yang
+    given-names: Kang
+  - family-names: Zhao
+    given-names: Peiwei
+  - family-names: Chen
+    given-names: Junchi
+  - family-names: Diao
+    given-names: Yunfeng
+  - family-names: Liu
+    given-names: He
+  - family-names: Chu
+    given-names: Qi
+  - family-names: Gong
+    given-names: Tao
+year: 2026
+url: "https://arxiv.org/abs/2608.26535"

@@ -1,0 +1,33 @@
+# Core dependency versions from the development environment.
+# Platform: Linux; Python: 3.10.6; PyTorch CUDA runtime: 12.8.
+# Install compatible CUDA builds of PyTorch and FlashAttention first.
+# Recorded builds: torch 2.10.0+cu128, torchvision 0.25.0+cu128,
+# and flash-attn 2.8.3+cu126torch2.10.
+# Then run: python -m pip install -r environments.txt
+
+# Training and inference
+torch==2.10.0
+torchvision==0.25.0
+torchaudio==2.10.0
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+accelerate==1.14.0
+deepspeed==0.19.5
+peft==0.19.1
+trl==0.29.1
+flash-attn==2.8.3
+
+# ms-swift 4.2.0.dev0: install the source revision used by this code.
+ms-swift @ git+https://github.com/modelscope/ms-swift.git@647b0c7a556cd575d4357890e3205e90f9708df7
+
+# Data and multimodal processing
+datasets==4.8.4
+safetensors==0.8.0
+numpy==2.2.6
+qwen-omni-utils==0.0.9
+decord==0.6.0
+av==17.1.0
+librosa==0.11.0
+soundfile==0.14.0
+Pillow==11.3.0

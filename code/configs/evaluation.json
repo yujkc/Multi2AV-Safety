@@ -1,0 +1,5 @@
+{
+  "all32": "https://huggingface.co/datasets/zhu-thu-22/GuardReasoner-Omni-data",
+  "omni": "https://huggingface.co/datasets/Leyiii/Omni-SafetyBench",
+  "multi2av_safety": "https://huggingface.co/datasets/yuzhongkanriluo/Multi2AV-Safety"
+}
